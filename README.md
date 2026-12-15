@@ -4,10 +4,10 @@ B.Tech Computer Science Engineering Student
 Interested in Cybersecurity, Artificial Intelligence, and Software Development
 
 # Technical Interests:
--> Cybersecurity and Network Security
--> Machine Learning and AI
--> Data Structures and Algorithms
--> Python and C/C++ Development
+1. Cybersecurity and Network Security
+2. Machine Learning and AI
+3. Data Structures and Algorithms
+4. Python and C/C++ Development
 
 # Current Projects
 1. Network Vulnerability Scanner - C, Python, NVD API
